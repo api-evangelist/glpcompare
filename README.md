@@ -72,15 +72,39 @@ GLPcompare provides a free, read‑only MCP (Machine‑Readable Clinical Pricing
 
 Everything profiled for GLPcompare is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/glpcompare/](https://apis.io/providers/glpcompare/)** — or go straight to one of the APIs or properties below.
 
+### APIs (3)
+
+- [GLPcompare Medications API](https://apis.io/apis/glpcompare/glpcompare-medications-api/) — The Medications API from GLPcompare — 1 operation(s) for medications.
+- [GLPcompare Prices API](https://apis.io/apis/glpcompare/glpcompare-prices-api/) — The Prices API from GLPcompare — 1 operation(s) for prices.
+- [GLPcompare Sellers API](https://apis.io/apis/glpcompare/glpcompare-sellers-api/) — The Sellers API from GLPcompare — 1 operation(s) for sellers.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [GLPcompare Agentic Access](https://apis.io/agentic-access/glpcompare/glpcompare-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [GLPcompare API Rules](https://apis.io/rules/glpcompare/glpcompare-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Glpcompare Domain Security](https://apis.io/security/glpcompare/glpcompare-domain-security/)
+- [GLPcompare Domain Security](https://apis.io/security/glpcompare/glpcompare-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [GLPcompare Plans Pricing](https://apis.io/plans/glpcompare/glpcompare-plans-pricing/)
 
 ## Where to find this API
 
@@ -96,33 +120,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 15.2** — emerging · rubric 0.27.0 · scored 2026-11-08
+**Kin Score 39.4** — developing · rubric 0.28.0 · scored 2026-11-25
 
 | Facet | Score |
 |---|---|
-| Discoverability | 50.0 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
+| Discoverability | 68.3 |
+| Contract quality | 44.1 |
+| Contract governance | 65.5 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 31.0 |
-| Access clarity | 21.1 |
+| Developer ergonomics | 37.4 |
+| Access clarity | 32.3 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 29.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | — |
+| Spec Presence | yes |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
-| Well Known Catalog | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -134,7 +158,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 10.9** — Health
+**Regulatory alignment 10.2** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/glpcompare/](https://apis.io/providers/glpcompare/).
 
