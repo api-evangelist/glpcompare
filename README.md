@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GLPcompare provides a free, read‑only MCP (Machine‑Readable Clinical Pricing) server that streams cash prices, clinical evidence, and FDA shortage status for GLP‑1 medications. The platform aggregates data from multiple providers, cites sources, and updates regularly, enabling researchers, clinicians, and patients to compare drug pricing and availability without authentication. It also offers tools such as find_glp1_prices, find_seller_glp1_prices, and list_glp1_medications via a simple HTTP API.
+GLPcompare tracks current US self-pay (cash) prices for GLP-1 medications, compounded semaglutide and tirzepatide and brands such as Zepbound, Wegovy, Mounjaro and Ozempic, at telehealth sellers, pharmacies and manufacturer programs, each read on the seller's own page and dated. It publishes a free, read-only, keyless REST API (OpenAPI 3.1 at glpcompare.co/openapi.json) and a remote Streamable HTTP MCP server at glpcompare.co/api/mcp with price, seller, medication and insurance-coverage lookup tools. Data is licensed CC BY 4.0.
 
-**Areas:** GLP-1 · pricing · healthcare · API · free
+**Areas:** GLP-1 · Pricing · Healthcare · Free · MCP
 
 ## GLPcompare on APIs.io
 
@@ -74,9 +74,9 @@ Everything profiled for GLPcompare is published on APIs.io rather than in this r
 
 ### APIs (3)
 
-- [GLPcompare Medications API](https://apis.io/apis/glpcompare/glpcompare-medications-api/) — The Medications API from GLPcompare — 1 operation(s) for medications.
-- [GLPcompare Prices API](https://apis.io/apis/glpcompare/glpcompare-prices-api/) — The Prices API from GLPcompare — 1 operation(s) for prices.
-- [GLPcompare Sellers API](https://apis.io/apis/glpcompare/glpcompare-sellers-api/) — The Sellers API from GLPcompare — 1 operation(s) for sellers.
+- [GLPcompare Medications API](https://apis.io/apis/glpcompare/glpcompare-medications-api/) — Lists the GLP-1 medications GLPcompare tracks (GET /api/v1/medications), free and keyless.
+- [GLPcompare Prices API](https://apis.io/apis/glpcompare/glpcompare-prices-api/) — Finds current US cash prices for a GLP-1 medication ranked by cost per 30 days (GET /api/v1/prices), free and keyless.
+- [GLPcompare Sellers API](https://apis.io/apis/glpcompare/glpcompare-sellers-api/) — Returns the GLP-1 prices a named seller publishes (GET /api/v1/sellers), free and keyless.
 
 ### Published properties
 
@@ -87,6 +87,13 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [GLPcompare Agentic Access](https://apis.io/agentic-access/glpcompare/glpcompare-agentic-access/)
+
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [GLPcompare Medications Api Openapi Overlay](https://apis.io/overlays/glpcompare/glpcompare-medications-api-openapi-overlay/)
+- [GLPcompare Prices Api Openapi Overlay](https://apis.io/overlays/glpcompare/glpcompare-prices-api-openapi-overlay/)
 
 #### Governance rules (1)
 
@@ -120,27 +127,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 39.4** — developing · rubric 0.28.0 · scored 2026-11-25
+**Kin Score 43.5** — developing · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 44.1 |
-| Contract governance | 65.5 |
+| Discoverability | 78.3 |
+| Contract quality | 50.0 |
+| Contract governance | 79.1 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 37.4 |
 | Access clarity | 32.3 |
 
-**Agent readiness 29.4** — agent-ready
+**Agent readiness 33.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | unknown |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | — |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
@@ -149,7 +156,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
@@ -157,6 +164,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 10.2** — Health
 
